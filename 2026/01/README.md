@@ -51,6 +51,8 @@ This repo will include:
 
 Each folder will contain:
 
+- `problem1.txt`
+- `problem2.txt`
 - `solution.<language>` — The code for that day  
 - `README.md` — Notes on how Copilot was used
 - `input.txt` - The puzzle input for that day
